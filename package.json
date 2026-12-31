@@ -1,0 +1,14 @@
+{
+  "name": "power-reactor-3d-chase",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Standalone Three.js prototype (landscape, third person): steer the ship into number orbs that add up to the boss shield's number, fire the power shot, fly through the portal. Not part of the Godot game.",
+  "scripts": {
+    "models": "blender -b -P tools/make-models.py",
+    "build": "sh build.sh"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.180.0"
+  }
+}
